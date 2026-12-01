@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:46:00+00:00",
+ "generated": "2026-12-01T14:54:40+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -276,8 +276,8 @@
    "greenhouse"
   ]
  },
- "count": 39,
- "insurance_count": 27,
+ "count": 38,
+ "insurance_count": 26,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -317,7 +317,7 @@
    "company": "Kin",
    "location": "Remote (United States)",
    "url": "https://jobs.ashbyhq.com/kin/2c31ebcf-e785-44c6-91dd-147105d5f100",
-   "posted": "2026-11-17",
+   "posted": "2026-12-01",
    "source": "Ashby",
    "remote": true,
    "insurance": true,
@@ -410,6 +410,17 @@
    "remote": true,
    "insurance": true,
    "role_type": "Adjacent data role"
+  },
+  {
+   "title": "Senior Analyst, Enterprise Analytics",
+   "company": "EverQuote",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://careers.everquote.com/job/?gh_jid=8020215003",
+   "posted": "2026-10-09",
+   "source": "Greenhouse",
+   "insurance": true,
+   "role_type": "Adjacent data role",
+   "remote": false
   },
   {
    "title": "Senior Data Scientist \u2013 Risk Modeling (Senior Data Scientist \u2013 Modelado de Riesgos) - Hybrid",
@@ -511,17 +522,6 @@
    "remote": false
   },
   {
-   "title": "Director, Enterprise Analytics",
-   "company": "EverQuote",
-   "location": "Cambridge, Massachusetts, United States",
-   "url": "https://careers.everquote.com/job/?gh_jid=7978759003",
-   "posted": "2026-08-28",
-   "source": "Greenhouse",
-   "insurance": true,
-   "role_type": "Adjacent data role",
-   "remote": false
-  },
-  {
    "title": "Data Analyst (Analista de Datos) - Hybrid",
    "company": "Clara ",
    "location": "Bogota / CUN / Colombia; Bogota D.C. / DC / Colombia; Mexico City / CDMX / Mexico; Sao Paulo / SP / Brazil",
@@ -542,17 +542,6 @@
    "remote": false,
    "insurance": true,
    "role_type": "Adjacent data role"
-  },
-  {
-   "title": "Data Analyst, Clinical Data Effectiveness",
-   "company": "Clover Health",
-   "location": "Remote - USA",
-   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/7985986",
-   "posted": "2026-06-06",
-   "source": "Greenhouse",
-   "insurance": true,
-   "role_type": "Adjacent data role",
-   "remote": true
   },
   {
    "title": "Staff Data Engineer",
@@ -579,9 +568,9 @@
   {
    "title": "Analytics Engineer",
    "company": "Stripe",
-   "location": "New York",
-   "url": "https://stripe.com/jobs/search?gh_jid=8415333",
-   "posted": "2026-11-24",
+   "location": "New York or San Francisco",
+   "url": "https://stripe.com/jobs/search?gh_jid=8430938",
+   "posted": "2026-11-30",
    "source": "Greenhouse",
    "insurance": false,
    "role_type": "Analytics Engineer",
