@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:54:40+00:00",
+ "generated": "2026-12-02T14:54:28+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -20,9 +20,6 @@
    "ashby"
   ],
   "pieinsurance": [
-   "greenhouse"
-  ],
-  "atbay": [
    "greenhouse"
   ],
   "cowbellcyber": [
@@ -313,6 +310,17 @@
    "remote": false
   },
   {
+   "title": "Data Engineer",
+   "company": "Alan",
+   "location": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003",
+   "posted": "2026-12-02",
+   "source": "Ashby",
+   "remote": true,
+   "insurance": true,
+   "role_type": "Adjacent data role"
+  },
+  {
    "title": "Senior Data Engineer",
    "company": "Kin",
    "location": "Remote (United States)",
@@ -432,17 +440,6 @@
    "insurance": true,
    "role_type": "Adjacent data role",
    "remote": false
-  },
-  {
-   "title": "Data Engineer",
-   "company": "Alan",
-   "location": "Paris, France",
-   "url": "https://jobs.ashbyhq.com/alan/727111d2-85bf-4e93-bbce-7eb13d815252",
-   "posted": "2026-09-28",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
   },
   {
    "title": "Sr. Data Scientist",
