@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T14:54:28+00:00",
+ "generated": "2026-12-03T14:47:04+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -273,8 +273,8 @@
    "greenhouse"
   ]
  },
- "count": 38,
- "insurance_count": 26,
+ "count": 37,
+ "insurance_count": 25,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -385,17 +385,6 @@
    "remote": true,
    "insurance": true,
    "role_type": "Adjacent data role"
-  },
-  {
-   "title": "Data Engineer",
-   "company": "Branch",
-   "location": "Remote, US",
-   "url": "https://job-boards.greenhouse.io/branch/jobs/8044391003",
-   "posted": "2026-10-26",
-   "source": "Greenhouse",
-   "insurance": true,
-   "role_type": "Adjacent data role",
-   "remote": true
   },
   {
    "title": "Analytics and Pricing Expert \u2013 Insurance \ud83c\udde7\ud83c\uddea",
