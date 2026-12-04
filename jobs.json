@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:47:04+00:00",
+ "generated": "2026-12-04T14:54:15+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -20,6 +20,9 @@
    "ashby"
   ],
   "pieinsurance": [
+   "greenhouse"
+  ],
+  "atbay": [
    "greenhouse"
   ],
   "cowbellcyber": [
@@ -273,8 +276,8 @@
    "greenhouse"
   ]
  },
- "count": 37,
- "insurance_count": 25,
+ "count": 40,
+ "insurance_count": 27,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -308,6 +311,28 @@
    "insurance": true,
    "role_type": "Analytics Engineer",
    "remote": false
+  },
+  {
+   "title": "Pricing Data Scientist",
+   "company": "Marshmallow",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/marshmallow/086f8b22-5205-43b5-8b2a-75b0ad9fa13e",
+   "posted": "2026-12-03",
+   "source": "Ashby",
+   "remote": true,
+   "insurance": true,
+   "role_type": "Adjacent data role"
+  },
+  {
+   "title": "Junior Pricing Data Scientist",
+   "company": "Marshmallow",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/marshmallow/99c302d4-2772-4e23-bc03-55bfea905f66",
+   "posted": "2026-12-03",
+   "source": "Ashby",
+   "remote": true,
+   "insurance": true,
+   "role_type": "Adjacent data role"
   },
   {
    "title": "Data Engineer",
@@ -649,6 +674,17 @@
    "remote": false,
    "insurance": false,
    "role_type": "Analytics Engineer"
+  },
+  {
+   "title": "Senior Analytics Engineer - Marketing",
+   "company": "Mercury",
+   "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+   "url": "https://job-boards.greenhouse.io/mercury/jobs/6194248004",
+   "posted": "2026-09-16",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
+   "remote": true
   },
   {
    "title": "Analytics Engineer, Conversational Analytics",
