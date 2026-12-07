@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:48:29+00:00",
+ "generated": "2026-12-07T14:55:10+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -276,8 +276,8 @@
    "greenhouse"
   ]
  },
- "count": 40,
- "insurance_count": 27,
+ "count": 37,
+ "insurance_count": 24,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -313,44 +313,11 @@
    "remote": false
   },
   {
-   "title": "Pricing Data Scientist",
-   "company": "Marshmallow",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/marshmallow/086f8b22-5205-43b5-8b2a-75b0ad9fa13e",
-   "posted": "2026-12-03",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
-  },
-  {
-   "title": "Junior Pricing Data Scientist",
-   "company": "Marshmallow",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/marshmallow/99c302d4-2772-4e23-bc03-55bfea905f66",
-   "posted": "2026-12-03",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
-  },
-  {
    "title": "Data Engineer",
    "company": "Alan",
    "location": "Paris, France",
    "url": "https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003",
    "posted": "2026-12-02",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
-  },
-  {
-   "title": "Senior Data Engineer",
-   "company": "Kin",
-   "location": "Remote (United States)",
-   "url": "https://jobs.ashbyhq.com/kin/2c31ebcf-e785-44c6-91dd-147105d5f100",
-   "posted": "2026-12-01",
    "source": "Ashby",
    "remote": true,
    "insurance": true,
