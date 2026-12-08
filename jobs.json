@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:55:10+00:00",
+ "generated": "2026-12-08T14:52:18+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -276,8 +276,8 @@
    "greenhouse"
   ]
  },
- "count": 37,
- "insurance_count": 24,
+ "count": 36,
+ "insurance_count": 23,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -474,17 +474,6 @@
    "posted": "2026-09-16",
    "source": "Ashby",
    "remote": false,
-   "insurance": true,
-   "role_type": "Adjacent data role"
-  },
-  {
-   "title": "Staff Analyst - Insurance Product & Countrywide Advanced Analytics (Remote, US)",
-   "company": "Openly",
-   "location": "Remote - United States",
-   "url": "https://jobs.ashbyhq.com/openly/6a1bfa0e-a1b3-44bf-b683-965dded4340a",
-   "posted": "2026-09-03",
-   "source": "Ashby",
-   "remote": true,
    "insurance": true,
    "role_type": "Adjacent data role"
   },
