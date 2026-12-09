@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:52:18+00:00",
+ "generated": "2026-12-09T14:48:50+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -200,9 +200,6 @@
   "duolingo": [
    "greenhouse"
   ],
-  "spotify": [
-   "lever"
-  ],
   "squarespace": [
    "greenhouse"
   ],
@@ -276,8 +273,8 @@
    "greenhouse"
   ]
  },
- "count": 36,
- "insurance_count": 23,
+ "count": 37,
+ "insurance_count": 21,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -357,17 +354,6 @@
    "remote": false
   },
   {
-   "title": "Portfolio analytics and forecasts actuary",
-   "company": "Alan",
-   "location": "Anywhere in France",
-   "url": "https://jobs.ashbyhq.com/alan/a5973d82-d4f2-48f8-8c96-70de49f14c9b",
-   "posted": "2026-10-27",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
-  },
-  {
    "title": "Analytics and pricing expert - Insurance",
    "company": "Alan",
    "location": "Anywhere in France",
@@ -421,17 +407,6 @@
    "insurance": true,
    "role_type": "Adjacent data role",
    "remote": false
-  },
-  {
-   "title": "Sr. Data Scientist",
-   "company": "Lemonade",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/Lemonade/db4cc9bb-e4c3-4b1a-b287-0d52d99a248c",
-   "posted": "2026-09-24",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
   },
   {
    "title": "Actuarial Data Analyst",
@@ -530,6 +505,39 @@
    "source": "Greenhouse",
    "insurance": true,
    "role_type": "Adjacent data role",
+   "remote": true
+  },
+  {
+   "title": "Analytics Engineer",
+   "company": "Snowflake",
+   "location": "US-CA-Dublin",
+   "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+   "posted": "2026-12-09",
+   "source": "Ashby",
+   "remote": false,
+   "insurance": false,
+   "role_type": "Analytics Engineer"
+  },
+  {
+   "title": "Staff People Analytics Engineer",
+   "company": "Reddit",
+   "location": "Remote - United States",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+   "posted": "2026-12-08",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
+   "remote": true
+  },
+  {
+   "title": "Data Analytics Engineer",
+   "company": "Coinbase",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+   "posted": "2026-12-08",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
    "remote": true
   },
   {
