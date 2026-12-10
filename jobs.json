@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:48:50+00:00",
+ "generated": "2026-12-10T14:52:26+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -273,8 +273,8 @@
    "greenhouse"
   ]
  },
- "count": 37,
- "insurance_count": 21,
+ "count": 38,
+ "insurance_count": 22,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -308,6 +308,17 @@
    "insurance": true,
    "role_type": "Analytics Engineer",
    "remote": false
+  },
+  {
+   "title": "Sr. Data Scientist",
+   "company": "Lemonade",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/Lemonade/db4cc9bb-e4c3-4b1a-b287-0d52d99a248c",
+   "posted": "2026-12-09",
+   "source": "Ashby",
+   "remote": true,
+   "insurance": true,
+   "role_type": "Adjacent data role"
   },
   {
    "title": "Data Engineer",
