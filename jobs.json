@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:52:26+00:00",
+ "generated": "2026-12-11T14:46:12+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -274,7 +274,7 @@
   ]
  },
  "count": 38,
- "insurance_count": 22,
+ "insurance_count": 21,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -286,17 +286,6 @@
    "insurance": true,
    "role_type": "Analytics Engineer",
    "remote": false
-  },
-  {
-   "title": "Analytics Engineer",
-   "company": "Shepherd",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/shepherd/2ee4ffbf-a5fd-4f6b-99bd-a06eb0efc4ce",
-   "posted": "2026-10-07",
-   "source": "Ashby",
-   "remote": false,
-   "insurance": true,
-   "role_type": "Analytics Engineer"
   },
   {
    "title": "Senior Data Analytics Engineer",
@@ -516,6 +505,17 @@
    "source": "Greenhouse",
    "insurance": true,
    "role_type": "Adjacent data role",
+   "remote": true
+  },
+  {
+   "title": "Sr. Analytics Engineer - R&D",
+   "company": "Fivetran ",
+   "location": "PHL - Remote",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+   "posted": "2026-12-11",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
    "remote": true
   },
   {
