@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:52:43+00:00",
+ "generated": "2026-12-16T14:52:02+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -270,7 +270,7 @@
    "greenhouse"
   ]
  },
- "count": 38,
+ "count": 39,
  "insurance_count": 21,
  "jobs": [
   {
@@ -329,7 +329,7 @@
    "role_type": "Adjacent data role"
   },
   {
-   "title": "Staff Data Scientist",
+   "title": "Staff Data Scientist, Machine Learning",
    "company": "Ethos Life",
    "location": "Remote US",
    "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8927208002",
@@ -505,6 +505,28 @@
    "remote": true
   },
   {
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "company": "Affirm",
+   "location": "Remote Poland",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
+   "remote": true
+  },
+  {
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "company": "Affirm",
+   "location": "Remote Spain",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
+   "remote": true
+  },
+  {
    "title": "Sr. Analytics Engineer - R&D",
    "company": "Fivetran ",
    "location": "PHL - Remote",
@@ -598,17 +620,6 @@
    "location": "Remote - United States",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
    "posted": "2026-10-14",
-   "source": "Greenhouse",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": true
-  },
-  {
-   "title": "Director, Analytics Engineering ",
-   "company": "GitLab",
-   "location": "Remote, Canada; Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883003002",
-   "posted": "2026-10-13",
    "source": "Greenhouse",
    "insurance": false,
    "role_type": "Analytics Engineer",
