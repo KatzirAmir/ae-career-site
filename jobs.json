@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:52:02+00:00",
+ "generated": "2026-12-17T14:52:38+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -271,7 +271,7 @@
   ]
  },
  "count": 39,
- "insurance_count": 21,
+ "insurance_count": 22,
  "jobs": [
   {
    "title": "Director, Analytics Engineering",
@@ -293,6 +293,17 @@
    "source": "Greenhouse",
    "insurance": true,
    "role_type": "Analytics Engineer",
+   "remote": false
+  },
+  {
+   "title": "Senior Data Engineer",
+   "company": "Ethos Life",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8976354002",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "insurance": true,
+   "role_type": "Adjacent data role",
    "remote": false
   },
   {
@@ -569,17 +580,6 @@
    "insurance": false,
    "role_type": "Analytics Engineer",
    "remote": true
-  },
-  {
-   "title": "Analytics Engineer",
-   "company": "Stripe",
-   "location": "New York or San Francisco",
-   "url": "https://stripe.com/jobs/search?gh_jid=8430938",
-   "posted": "2026-11-30",
-   "source": "Greenhouse",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": false
   },
   {
    "title": "Sr. Manager, Analytics Engineering",
