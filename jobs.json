@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:57:45+00:00",
+ "generated": "2026-12-22T14:49:41+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -274,17 +274,6 @@
  "insurance_count": 22,
  "jobs": [
   {
-   "title": "Director, Analytics Engineering",
-   "company": "Oscar Health",
-   "location": "New York, New York, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8301400",
-   "posted": "2026-10-20",
-   "source": "Greenhouse",
-   "insurance": true,
-   "role_type": "Analytics Engineer",
-   "remote": false
-  },
-  {
    "title": "Senior Data Analytics Engineer",
    "company": "Insurify",
    "location": "Sofia, Bulgaria - Hybrid",
@@ -338,6 +327,17 @@
    "remote": true,
    "insurance": true,
    "role_type": "Adjacent data role"
+  },
+  {
+   "title": "Senior Data Engineer II",
+   "company": "Oscar Health",
+   "location": "New York, New York, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8386377",
+   "posted": "2026-11-16",
+   "source": "Greenhouse",
+   "insurance": true,
+   "role_type": "Adjacent data role",
+   "remote": false
   },
   {
    "title": "Staff Data Scientist, Machine Learning",
@@ -516,15 +516,15 @@
    "remote": true
   },
   {
-   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
-   "company": "Affirm",
-   "location": "Remote Poland",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
-   "posted": "2026-12-16",
+   "title": "Analytics Engineer, Finance & Strategy",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636",
+   "posted": "2026-12-21",
    "source": "Greenhouse",
    "insurance": false,
    "role_type": "Analytics Engineer",
-   "remote": true
+   "remote": false
   },
   {
    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
@@ -538,7 +538,18 @@
    "remote": true
   },
   {
-   "title": "Sr. Analytics Engineer - R&D",
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "company": "Affirm",
+   "location": "Remote Poland",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
+   "remote": true
+  },
+  {
+   "title": "Senior Analytics Engineer, R&D",
    "company": "Fivetran ",
    "location": "PHL - Remote",
    "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
@@ -686,17 +697,6 @@
    "location": "San Francisco, CA",
    "url": "https://boards.greenhouse.io/faire/jobs/8804205002?gh_jid=8804205002",
    "posted": "2026-09-11",
-   "source": "Greenhouse",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": false
-  },
-  {
-   "title": "Analytics Engineer Intern",
-   "company": "Coinbase",
-   "location": "Hybrid - New York, NY",
-   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-   "posted": "2026-09-08",
    "source": "Greenhouse",
    "insurance": false,
    "role_type": "Analytics Engineer",
