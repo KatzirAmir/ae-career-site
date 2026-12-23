@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:49:41+00:00",
+ "generated": "2026-12-23T14:50:39+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -329,11 +329,11 @@
    "role_type": "Adjacent data role"
   },
   {
-   "title": "Senior Data Engineer II",
+   "title": "Senior Data Scientist II, Fraud",
    "company": "Oscar Health",
    "location": "New York, New York, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8386377",
-   "posted": "2026-11-16",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8256400",
+   "posted": "2026-11-06",
    "source": "Greenhouse",
    "insurance": true,
    "role_type": "Adjacent data role",
@@ -516,6 +516,17 @@
    "remote": true
   },
   {
+   "title": "Analytics Engineer, Platforms Data Science",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+   "posted": "2026-12-22",
+   "source": "Greenhouse",
+   "insurance": false,
+   "role_type": "Analytics Engineer",
+   "remote": false
+  },
+  {
    "title": "Analytics Engineer, Finance & Strategy",
    "company": "Robinhood",
    "location": "Menlo Park, CA",
@@ -529,8 +540,8 @@
   {
    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
    "company": "Affirm",
-   "location": "Remote Spain",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
+   "location": "Remote Poland",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
    "posted": "2026-12-16",
    "source": "Greenhouse",
    "insurance": false,
@@ -540,8 +551,8 @@
   {
    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
    "company": "Affirm",
-   "location": "Remote Poland",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+   "location": "Remote Spain",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
    "posted": "2026-12-16",
    "source": "Greenhouse",
    "insurance": false,
@@ -591,17 +602,6 @@
    "insurance": false,
    "role_type": "Analytics Engineer",
    "remote": true
-  },
-  {
-   "title": "Sr. Manager, Analytics Engineering",
-   "company": "Betterment",
-   "location": "Betterment HQ - New York City",
-   "url": "https://www.betterment.com/careers/current-openings/job?gh_jid=8319091&gh_jid=8319091",
-   "posted": "2026-10-26",
-   "source": "Greenhouse",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": false
   },
   {
    "title": "Senior Analytics Engineer",
