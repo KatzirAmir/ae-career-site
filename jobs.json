@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:50:39+00:00",
+ "generated": "2026-12-24T14:56:10+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -78,9 +78,6 @@
   ],
   "neptune": [
    "ashby"
-  ],
-  "kettle": [
-   "greenhouse"
   ],
   "everquote": [
    "greenhouse"
@@ -270,8 +267,8 @@
    "greenhouse"
   ]
  },
- "count": 39,
- "insurance_count": 22,
+ "count": 37,
+ "insurance_count": 21,
  "jobs": [
   {
    "title": "Senior Data Analytics Engineer",
@@ -415,17 +412,6 @@
    "insurance": true,
    "role_type": "Adjacent data role",
    "remote": false
-  },
-  {
-   "title": "Actuarial Data Analyst",
-   "company": "Shepherd",
-   "location": "New York City",
-   "url": "https://jobs.ashbyhq.com/shepherd/6100294f-ac13-4a9a-bf5c-8b49a8925820",
-   "posted": "2026-09-23",
-   "source": "Ashby",
-   "remote": false,
-   "insurance": true,
-   "role_type": "Adjacent data role"
   },
   {
    "title": "Marketing Data Analyst (Contract)",
@@ -586,17 +572,6 @@
    "company": "Reddit",
    "location": "Remote - United States",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
-   "posted": "2026-12-08",
-   "source": "Greenhouse",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": true
-  },
-  {
-   "title": "Data Analytics Engineer",
-   "company": "Coinbase",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
    "posted": "2026-12-08",
    "source": "Greenhouse",
    "insurance": false,
