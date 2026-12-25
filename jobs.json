@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:56:10+00:00",
+ "generated": "2026-12-25T14:51:02+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -260,15 +260,12 @@
   "clickup": [
    "ashby"
   ],
-  "miro": [
-   "ashby"
-  ],
   "tripadvisor": [
    "greenhouse"
   ]
  },
- "count": 37,
- "insurance_count": 21,
+ "count": 36,
+ "insurance_count": 20,
  "jobs": [
   {
    "title": "Senior Data Analytics Engineer",
@@ -309,17 +306,6 @@
    "location": "Paris, France",
    "url": "https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003",
    "posted": "2026-12-02",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
-  },
-  {
-   "title": "Senior Analyst, Attribute Analytics (Imagery & Property Data)",
-   "company": "Kin",
-   "location": "Remote (United States)",
-   "url": "https://jobs.ashbyhq.com/kin/c890833a-b6b2-40d2-a028-177efbb46efa",
-   "posted": "2026-11-16",
    "source": "Ashby",
    "remote": true,
    "insurance": true,
@@ -526,8 +512,8 @@
   {
    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
    "company": "Affirm",
-   "location": "Remote Poland",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+   "location": "Remote Spain",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
    "posted": "2026-12-16",
    "source": "Greenhouse",
    "insurance": false,
@@ -537,8 +523,8 @@
   {
    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
    "company": "Affirm",
-   "location": "Remote Spain",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
+   "location": "Remote Poland",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
    "posted": "2026-12-16",
    "source": "Greenhouse",
    "insurance": false,
