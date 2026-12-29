@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:49:32+00:00",
+ "generated": "2026-12-29T14:48:40+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -236,9 +236,6 @@
   "peloton": [
    "greenhouse"
   ],
-  "ro": [
-   "lever"
-  ],
   "calm": [
    "greenhouse"
   ],
@@ -264,7 +261,7 @@
    "greenhouse"
   ]
  },
- "count": 36,
+ "count": 34,
  "insurance_count": 20,
  "jobs": [
   {
@@ -279,6 +276,17 @@
    "remote": false
   },
   {
+   "title": "Sr. Data Scientist",
+   "company": "Lemonade",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/Lemonade/db4cc9bb-e4c3-4b1a-b287-0d52d99a248c",
+   "posted": "2026-12-28",
+   "source": "Ashby",
+   "remote": true,
+   "insurance": true,
+   "role_type": "Adjacent data role"
+  },
+  {
    "title": "Senior Data Engineer",
    "company": "Ethos Life",
    "location": "Bangalore, India",
@@ -288,17 +296,6 @@
    "insurance": true,
    "role_type": "Adjacent data role",
    "remote": false
-  },
-  {
-   "title": "Sr. Data Scientist",
-   "company": "Lemonade",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/Lemonade/db4cc9bb-e4c3-4b1a-b287-0d52d99a248c",
-   "posted": "2026-12-09",
-   "source": "Ashby",
-   "remote": true,
-   "insurance": true,
-   "role_type": "Adjacent data role"
   },
   {
    "title": "Data Engineer",
@@ -587,17 +584,6 @@
    "remote": false
   },
   {
-   "title": "Analytics Engineer",
-   "company": "Reddit",
-   "location": "Remote - United States",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
-   "posted": "2026-10-14",
-   "source": "Greenhouse",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": true
-  },
-  {
    "title": "Senior Analytics Engineer - Retailer Growth",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -640,17 +626,6 @@
    "insurance": false,
    "role_type": "Analytics Engineer",
    "remote": true
-  },
-  {
-   "title": "Analytics Engineer, Conversational Analytics",
-   "company": "Ro",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/ro/3910baa9-f961-4380-ad0a-01deec07f7a2",
-   "posted": "2026-09-16",
-   "source": "Lever",
-   "insurance": false,
-   "role_type": "Analytics Engineer",
-   "remote": false
   },
   {
    "title": "Senior Product Analytics Engineer - Ads",
