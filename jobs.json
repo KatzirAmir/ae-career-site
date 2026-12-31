@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:52:57+00:00",
+ "generated": "2026-12-31T14:54:00+00:00",
  "boards_found": {
   "lemonade": [
    "ashby"
@@ -264,8 +264,8 @@
    "greenhouse"
   ]
  },
- "count": 35,
- "insurance_count": 20,
+ "count": 36,
+ "insurance_count": 21,
  "jobs": [
   {
    "title": "Senior Data Analytics Engineer",
@@ -277,6 +277,17 @@
    "insurance": true,
    "role_type": "Analytics Engineer",
    "remote": false
+  },
+  {
+   "title": "Senior Product Data Analyst",
+   "company": "Lemonade",
+   "location": "TLV",
+   "url": "https://jobs.ashbyhq.com/Lemonade/2a926cd3-bf5a-4520-b985-f7a8d9de7343",
+   "posted": "2026-12-31",
+   "source": "Ashby",
+   "remote": false,
+   "insurance": true,
+   "role_type": "Adjacent data role"
   },
   {
    "title": "Sr. Data Scientist",
